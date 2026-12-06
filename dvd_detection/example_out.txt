@@ -1,0 +1,121 @@
+{
+    "Description": String(
+        "CD-ROM Drive",
+    ),
+    "ErrorDescription": Null,
+    "Capabilities": Array(
+        [
+            UI2(
+                3,
+            ),
+            UI2(
+                7,
+            ),
+        ],
+    ),
+    "MaximumComponentLength": Null,
+    "MediaType": String(
+        "UNKNOWN",
+    ),
+    "PowerManagementCapabilities": Array(
+        [],
+    ),
+    "SystemCreationClassName": String(
+        "Win32_ComputerSystem",
+    ),
+    "DefaultBlockSize": Null,
+    "DeviceID": String(
+        "USBSTOR\\CDROM&VEN_PIONEER&PROD_BD-RW__BDR-UD02D&REV_1.00\\004D45444C30353333303757&0",
+    ),
+    "MinBlockSize": Null,
+    "DriveIntegrity": Null,
+    "MfrAssignedRevisionLevel": String(
+        "1.00",
+    ),
+    "MediaLoaded": Bool(
+        false,
+    ),
+    "ErrorMethodology": Null,
+    "Manufacturer": String(
+        "(Standard CD-ROM drives)",
+    ),
+    "RevisionLevel": Null,
+    "TransferRate": R8(
+        -1.0,
+    ),
+    "CreationClassName": String(
+        "Win32_CDROMDrive",
+    ),
+    "ConfigManagerErrorCode": UI4(
+        0,
+    ),
+    "VolumeName": Null,
+    "FileSystemFlags": Null,
+    "VolumeSerialNumber": Null,
+    "Drive": String(
+        "E:",
+    ),
+    "NeedsCleaning": Null,
+    "PowerManagementSupported": Null,
+    "NumberOfMediaSupported": Null,
+    "SCSILogicalUnit": UI2(
+        0,
+    ),
+    "Status": String(
+        "OK",
+    ),
+    "StatusInfo": Null,
+    "Id": String(
+        "E:",
+    ),
+    "FileSystemFlagsEx": Null,
+    "CapabilityDescriptions": Array(
+        [
+            String(
+                "Random Access",
+            ),
+            String(
+                " Supports Removable Media",
+            ),
+        ],
+    ),
+    "SerialNumber": String(
+        "004D45444C30353333303757",
+    ),
+    "PNPDeviceID": String(
+        "USBSTOR\\CDROM&VEN_PIONEER&PROD_BD-RW__BDR-UD02D&REV_1.00\\004D45444C30353333303757&0",
+    ),
+    "Size": Null,
+    "ConfigManagerUserConfig": Bool(
+        false,
+    ),
+    "SCSITargetId": UI2(
+        0,
+    ),
+    "Name": String(
+        "PIONEER BD-RW  BDR-UD02D USB Device",
+    ),
+    "SystemName": String(
+        "BEAM",
+    ),
+    "Caption": String(
+        "PIONEER BD-RW  BDR-UD02D USB Device",
+    ),
+    "SCSIBus": UI4(
+        0,
+    ),
+    "LastErrorCode": Null,
+    "Availability": UI2(
+        3,
+    ),
+    "ErrorCleared": Null,
+    "CompressionMethod": String(
+        "Unknown",
+    ),
+    "MaxBlockSize": Null,
+    "MaxMediaSize": Null,
+    "InstallDate": Null,
+    "SCSIPort": UI2(
+        0,
+    ),
+}
